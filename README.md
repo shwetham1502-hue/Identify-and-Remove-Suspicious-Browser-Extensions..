@@ -15,13 +15,13 @@ The goal of this task was to review all installed Google Chrome extensions, iden
 6. Verified browser performance after cleanup.
 
 ## Extensions Before Cleanup
-- Google Docs Offline – ✅ Safe (Google official extension)
-- Adobe Acrobat – ✅ Safe (Adobe official extension)
-- [Unsafe Extension Name] – ❌ Removed (Flagged unsafe by Chrome)
+- Google Docs Offline – Safe (Google official extension)
+- Adobe Acrobat –  Safe (Adobe official extension)
+- [Unsafe Extension Name] –  Removed (Flagged unsafe by Chrome)
 
 ## Extensions After Cleanup
-- Google Docs Offline – ✅ Safe
-- Adobe Acrobat – ✅ Safe
+- Google Docs Offline – Safe
+- Adobe Acrobat –  Safe
 
 ## Extensions Removed
 - **[Unsafe Extension Name]** — Flagged unsafe by Chrome, not essential, and could pose security risks.
